@@ -1,6 +1,6 @@
 # JustSimple Tools 🚀
 
-**[JustSimple.tools](https://justsimple.tools/)** is an **online tools directory** built for developers, indie hackers, creators, and startups.  
+**[JustSimple.tools](https://www.justsimple.tools/)** is an **online tools directory** built for developers, indie hackers, creators, and startups.  
 We curate the **most useful and efficient tools** to help you **build, validate, and grow** your projects faster.  
 
 Whether you’re working on **SaaS development, product design, marketing, or searching for open-source alternatives**, you’ll find the right tools here.  
@@ -53,7 +53,7 @@ Optimized for GitHub, Google, and community searches.
 
 ## 🌐 Visit JustSimple Tools  
 
-👉 [https://justsimple.tools](https://justsimple.tools/)  
+👉 [https://www.justsimple.tools](https://www.justsimple.tools/)  
 
 Discover, bookmark, and share the best tools all in one place.  
 
@@ -70,7 +70,7 @@ We welcome contributions from developers, designers, and indie hackers:
 
 ## 📬 Connect  
 
-- Twitter/X: [@justsimpletools](https://x.com/justsimpletools)  
+- Twitter/X: [@ScoSkyler](https://x.com/ScoSkyler)  
 - Email: hello@justsimple.tools  
 
 ---
